@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Breadsite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+          integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+          crossorigin="anonymous"
+          referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav class="page-nav">
+        <div class="page-nav-container">
+            <a href="index.html" class="page-nav-logo">BREADSITE</a>
+            <div class="page-nav-links">
+                <a href="blog.html" class="page-nav-link active">Blog</a>
+                <a href="contact.html" class="page-nav-link">Contact</a>
+                <a href="projects.html" class="page-nav-link">Projects</a>
+                <a href="gallery.html" class="page-nav-link">Gallery</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Ticker Tape — full width -->
+        <div class="ticker-tape-wrapper">
+            <div class="tradingview-widget-container">
+                <div class="tradingview-widget-container__widget"></div>
+                <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+                {
+                    "symbols": [
+                        { "proName": "BINANCE:BTCUSDT",    "title": "Bitcoin" },
+                        { "proName": "BINANCE:ETHUSDT",    "title": "Ethereum" },
+                        { "proName": "NASDAQ:IREN",        "title": "IREN" },
+                        { "proName": "NASDAQ:RGTI",        "title": "RGTI" },
+                        { "proName": "NYSE:CRCL",          "title": "Circle" },
+                        { "proName": "NASDAQ:TSLA",        "title": "Tesla" },
+                        { "proName": "NYSE:ORCL",          "title": "Oracle" },
+                        { "proName": "NASDAQ:AAPL",        "title": "Apple" },
+                        { "proName": "NASDAQ:COIN",        "title": "Coinbase" },
+                        { "proName": "NASDAQ:HOOD",        "title": "Robinhood" }
+                    ],
+                    "showSymbolLogo": true,
+                    "isTransparent": true,
+                    "displayMode": "adaptive",
+                    "colorTheme": "dark",
+                    "locale": "en"
+                }
+                </script>
+            </div>
+
+            <!-- Live price strip -->
+            <div class="coingecko-strip">
+                <span class="cg-item">
+                    <span class="cg-symbol">VIRTUAL</span>
+                    <span class="cg-price" id="virtual-price">—</span>
+                    <span class="cg-change" id="virtual-change">—</span>
+                </span>
+                <span class="cg-divider"></span>
+                <span class="cg-item">
+                    <span class="cg-symbol">REPPO</span>
+                    <span class="cg-price" id="reppo-price">—</span>
+                    <span class="cg-change" id="reppo-change">—</span>
+                </span>
+                <span class="cg-divider"></span>
+                <span class="cg-item">
+                    <span class="cg-symbol">FACY</span>
+                    <span class="cg-price" id="facy-price">—</span>
+                    <span class="cg-change" id="facy-change">—</span>
+                </span>
+                <span class="cg-divider"></span>
+                <span class="cg-item">
+                    <span class="cg-symbol">TIBBIR</span>
+                    <span class="cg-price" id="tibbir-price">—</span>
+                    <span class="cg-change" id="tibbir-change">—</span>
+                </span>
+                <span class="cg-divider"></span>
+                <span class="cg-item">
+                    <span class="cg-symbol">PRXVT</span>
+                    <span class="cg-price" id="prxvt-price">—</span>
+                    <span class="cg-change" id="prxvt-change">—</span>
+                </span>
+            </div>
+        </div>
+
+        <div class="container">
+            <section class="content">
+                <div class="blog-grid">
+                    <article class="blog-post">
+                        <h3>Welcome to Our Blog</h3>
+                        <p class="post-meta">Posted on February 6, 2026</p>
+                        <p>This is your first blog post. Share your thoughts, ideas, and stories with your audience.</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                    <article class="blog-post">
+                        <h3>Getting Started with Web Development</h3>
+                        <p class="post-meta">Posted on February 5, 2026</p>
+                        <p>Learn the fundamentals of web development and start building amazing websites.</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                    <article class="blog-post">
+                        <h3>Design Trends for 2026</h3>
+                        <p class="post-meta">Posted on February 4, 2026</p>
+                        <p>Explore the latest design trends and how to incorporate them into your projects.</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                </div>
+            </section>
+        </div>
+
+        <!-- Newsletter Signup -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-box">
+                    <h3>Weekly Newsletter</h3>
+                    <p class="newsletter-description">Stay updated with the latest financial news and insights!</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Breadsite. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/brett-owen22/" target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="https://www.instagram.com/brett.owen/" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://github.com/brett-owen22" target="_blank" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/blog-loader.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        (function livePrices() {
+            function fmtCrypto(p) {
+                if (p >= 1)    return '$' + p.toFixed(2);
+                if (p >= 0.01) return '$' + p.toFixed(4);
+                return '$' + p.toFixed(6);
+            }
+            function setPrice(id, priceStr, pct) {
+                const priceEl  = document.getElementById(id + '-price');
+                const changeEl = document.getElementById(id + '-change');
+                if (!priceEl || !changeEl) return;
+                priceEl.textContent = priceStr;
+                const sign = pct >= 0 ? '+' : '';
+                changeEl.textContent = sign + pct.toFixed(2) + '%';
+                changeEl.style.color = pct >= 0 ? '#00c853' : '#ff5252';
+            }
+            function loadCG() {
+                fetch('https://api.coingecko.com/api/v3/simple/price'
+                    + '?ids=virtual-protocol,reppo,araistotle,ribbita-by-virtuals,prxvt-by-virtuals'
+                    + '&vs_currencies=usd&include_24hr_change=true')
+                    .then(r => r.json())
+                    .then(d => {
+                        const virt = d['virtual-protocol'];
+                        const repp = d['reppo'];
+                        const facy = d['araistotle'];
+                        const tibb = d['ribbita-by-virtuals'];
+                        const prxv = d['prxvt-by-virtuals'];
+                        if (virt) setPrice('virtual', fmtCrypto(virt.usd), virt.usd_24h_change);
+                        if (repp) setPrice('reppo',   fmtCrypto(repp.usd), repp.usd_24h_change);
+                        if (facy) setPrice('facy',    fmtCrypto(facy.usd), facy.usd_24h_change);
+                        if (tibb) setPrice('tibbir',  fmtCrypto(tibb.usd), tibb.usd_24h_change);
+                        if (prxv) setPrice('prxvt',   fmtCrypto(prxv.usd), prxv.usd_24h_change);
+                    })
+                    .catch(() => {});
+            }
+            loadCG();
+            setInterval(loadCG, 60000);
+        })();
+    </script>
+</body>
+</html>

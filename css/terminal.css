@@ -1,0 +1,364 @@
+/* Terminal Upload Styles */
+.terminal-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    background: #000000;
+    border: 3px solid #00FF00;
+    border-radius: 8px;
+    box-shadow: 0 0 30px rgba(0, 255, 0, 0.4);
+    overflow: hidden;
+}
+
+.terminal-header {
+    background: #000000;
+    padding: 0.75rem 1rem;
+    border-bottom: 2px solid #00FF00;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.terminal-title {
+    color: #00FF00;
+    font-weight: bold;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+.terminal-controls {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.control-btn {
+    width: 20px;
+    height: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #00FF00;
+    border-radius: 3px;
+    color: #00FF00;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.control-btn:hover {
+    background: #00FF00;
+    color: #000000;
+}
+
+.terminal-body {
+    padding: 1.5rem;
+    min-height: 400px;
+}
+
+.terminal-output {
+    margin-bottom: 1.5rem;
+    font-family: 'Courier New', 'Consolas', 'Monaco', monospace;
+    font-size: 0.9rem;
+}
+
+.terminal-output p {
+    margin: 0.5rem 0;
+    color: #00FF00;
+}
+
+.prompt {
+    color: #0066FF;
+    font-weight: bold;
+}
+
+.success {
+    color: #00FF00;
+    font-weight: bold;
+}
+
+.error {
+    color: #FF0000;
+    font-weight: bold;
+}
+
+.blink-cursor {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+.upload-zone {
+    border: 3px dashed #0066FF;
+    border-radius: 8px;
+    padding: 3rem 2rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: rgba(0, 102, 255, 0.05);
+    margin-bottom: 1.5rem;
+}
+
+.upload-zone:hover {
+    border-color: #00FF00;
+    background: rgba(0, 255, 0, 0.05);
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+}
+
+.upload-zone.drag-over {
+    border-color: #00FF00;
+    background: rgba(0, 255, 0, 0.1);
+    box-shadow: 0 0 30px rgba(0, 255, 0, 0.5);
+    transform: scale(1.02);
+}
+
+.upload-content {
+    pointer-events: none;
+}
+
+.upload-icon {
+    font-size: 4rem;
+    color: #0066FF;
+    margin-bottom: 1rem;
+    animation: float 2s ease-in-out infinite;
+}
+
+/* Font Awesome adjustments for terminal */
+.upload-icon i {
+    display: inline-block;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.upload-zone h3 {
+    color: #00FF00;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.upload-zone p {
+    color: #0066FF;
+    font-size: 1rem;
+}
+
+.file-list {
+    margin-bottom: 1.5rem;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.file-item {
+    background: rgba(0, 102, 255, 0.1);
+    border: 2px solid #0066FF;
+    border-radius: 5px;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.file-item:hover {
+    border-color: #00FF00;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.3);
+}
+
+.file-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+}
+
+.file-icon {
+    font-size: 1.5rem;
+    color: #0066FF;
+}
+
+.file-details h4 {
+    color: #00FF00;
+    margin: 0;
+    font-size: 1rem;
+}
+
+.file-details p {
+    color: #0066FF;
+    margin: 0.25rem 0 0 0;
+    font-size: 0.85rem;
+}
+
+.file-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.file-remove {
+    background: transparent;
+    border: 2px solid #FF0000;
+    color: #FF0000;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.file-remove:hover {
+    background: #FF0000;
+    color: #000000;
+}
+
+.terminal-controls-bottom {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.terminal-btn {
+    background: #0066FF;
+    color: #00FF00;
+    border: 2px solid #00FF00;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    flex: 1;
+}
+
+.terminal-btn:hover:not(:disabled) {
+    background: #00FF00;
+    color: #000000;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+}
+
+.terminal-btn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.terminal-btn.secondary {
+    background: transparent;
+    color: #0066FF;
+    border-color: #0066FF;
+}
+
+.terminal-btn.secondary:hover {
+    background: #0066FF;
+    color: #00FF00;
+    border-color: #00FF00;
+}
+
+.terminal-btn span {
+    margin-right: 0.5rem;
+}
+
+.terminal-log {
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #00FF00;
+    border-radius: 5px;
+    padding: 1rem;
+    min-height: 100px;
+    max-height: 200px;
+    overflow-y: auto;
+    font-family: 'Courier New', 'Consolas', 'Monaco', monospace;
+    font-size: 0.85rem;
+}
+
+.log-entry {
+    margin: 0.25rem 0;
+    color: #00FF00;
+}
+
+.log-entry.success {
+    color: #00FF00;
+}
+
+.log-entry.error {
+    color: #FF0000;
+}
+
+.log-entry.info {
+    color: #0066FF;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(0, 102, 255, 0.2);
+    border-radius: 4px;
+    margin-top: 0.5rem;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #00FF00;
+    transition: width 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+}
+
+/* Custom Scrollbar */
+.file-list::-webkit-scrollbar,
+.terminal-log::-webkit-scrollbar {
+    width: 10px;
+}
+
+.file-list::-webkit-scrollbar-track,
+.terminal-log::-webkit-scrollbar-track {
+    background: rgba(0, 102, 255, 0.1);
+    border-radius: 5px;
+}
+
+.file-list::-webkit-scrollbar-thumb,
+.terminal-log::-webkit-scrollbar-thumb {
+    background: #0066FF;
+    border-radius: 5px;
+}
+
+.file-list::-webkit-scrollbar-thumb:hover,
+.terminal-log::-webkit-scrollbar-thumb:hover {
+    background: #00FF00;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .terminal-container {
+        margin: 1rem;
+    }
+
+    .terminal-body {
+        padding: 1rem;
+    }
+
+    .upload-zone {
+        padding: 2rem 1rem;
+    }
+
+    .terminal-controls-bottom {
+        flex-direction: column;
+    }
+
+    .file-item {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .file-info {
+        flex-direction: column;
+        text-align: center;
+    }
+}

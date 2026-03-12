@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <!-- Simple test world map with major countries for demonstration -->
+  <!-- This is a simplified version - replace with detailed map from SimpleMaps -->
+
+  <!-- North America -->
+  <path id="US" data-name="United States" d="M50,80 L180,80 L180,150 L50,150 Z" />
+  <path id="CA" data-name="Canada" d="M50,30 L200,30 L200,75 L50,75 Z" />
+  <path id="MX" data-name="Mexico" d="M50,155 L150,155 L140,190 L60,190 Z" />
+
+  <!-- South America -->
+  <path id="BR" data-name="Brazil" d="M160,220 L210,220 L210,310 L160,310 Z" />
+  <path id="AR" data-name="Argentina" d="M140,290 L175,290 L170,360 L145,360 Z" />
+  <path id="CL" data-name="Chile" d="M120,270 L135,270 L135,360 L120,360 Z" />
+  <path id="CO" data-name="Colombia" d="M140,200 L170,200 L170,225 L140,225 Z" />
+  <path id="PE" data-name="Peru" d="M130,240 L160,240 L160,280 L130,280 Z" />
+
+  <!-- Europe -->
+  <path id="GB" data-name="United Kingdom" d="M370,60 L395,60 L395,85 L370,85 Z" />
+  <path id="FR" data-name="France" d="M380,95 L420,95 L420,130 L380,130 Z" />
+  <path id="DE" data-name="Germany" d="M415,75 L450,75 L450,105 L415,105 Z" />
+  <path id="ES" data-name="Spain" d="M350,120 L390,120 L390,150 L350,150 Z" />
+  <path id="IT" data-name="Italy" d="M435,110 L455,110 L450,150 L440,150 Z" />
+  <path id="RU" data-name="Russia" d="M460,30 L700,30 L700,120 L460,120 Z" />
+  <path id="NO" data-name="Norway" d="M420,20 L450,20 L450,70 L420,70 Z" />
+  <path id="SE" data-name="Sweden" d="M440,25 L465,25 L465,75 L440,75 Z" />
+
+  <!-- Africa -->
+  <path id="EG" data-name="Egypt" d="M470,140 L510,140 L510,170 L470,170 Z" />
+  <path id="NG" data-name="Nigeria" d="M400,190 L430,190 L430,210 L400,210 Z" />
+  <path id="ZA" data-name="South Africa" d="M480,310 L530,310 L530,350 L480,350 Z" />
+  <path id="KE" data-name="Kenya" d="M510,220 L535,220 L535,250 L510,250 Z" />
+  <path id="ET" data-name="Ethiopia" d="M515,200 L545,200 L545,225 L515,225 Z" />
+
+  <!-- Asia -->
+  <path id="CN" data-name="China" d="M600,90 L700,90 L700,170 L600,170 Z" />
+  <path id="IN" data-name="India" d="M590,180 L640,180 L630,250 L600,250 Z" />
+  <path id="JP" data-name="Japan" d="M720,100 L745,100 L745,150 L720,150 Z" />
+  <path id="KR" data-name="South Korea" d="M710,115 L730,115 L730,135 L710,135 Z" />
+  <path id="TH" data-name="Thailand" d="M640,210 L665,210 L665,245 L640,245 Z" />
+  <path id="VN" data-name="Vietnam" d="M665,200 L685,200 L685,240 L665,240 Z" />
+  <path id="ID" data-name="Indonesia" d="M650,260 L730,260 L730,290 L650,290 Z" />
+  <path id="MY" data-name="Malaysia" d="M640,245 L690,245 L690,265 L640,265 Z" />
+  <path id="PH" data-name="Philippines" d="M695,210 L720,210 L720,245 L695,245 Z" />
+  <path id="SA" data-name="Saudi Arabia" d="M520,165 L570,165 L570,200 L520,200 Z" />
+  <path id="TR" data-name="Turkey" d="M485,105 L530,105 L530,130 L485,130 Z" />
+  <path id="IR" data-name="Iran" d="M540,140 L585,140 L585,175 L540,175 Z" />
+  <path id="IQ" data-name="Iraq" d="M510,145 L545,145 L545,170 L510,170 Z" />
+  <path id="PK" data-name="Pakistan" d="M575,165 L610,165 L610,195 L575,195 Z" />
+
+  <!-- Oceania -->
+  <path id="AU" data-name="Australia" d="M650,300 L760,300 L760,370 L650,370 Z" />
+  <path id="NZ" data-name="New Zealand" d="M770,330 L790,330 L790,370 L770,370 Z" />
+
+  <!-- Additional European countries -->
+  <path id="PL" data-name="Poland" d="M455,70 L485,70 L485,95 L455,95 Z" />
+  <path id="NL" data-name="Netherlands" d="M405,70 L425,70 L425,85 L405,85 Z" />
+  <path id="BE" data-name="Belgium" d="M405,85 L425,85 L425,98 L405,98 Z" />
+  <path id="CH" data-name="Switzerland" d="M420,108 L440,108 L440,120 L420,120 Z" />
+  <path id="AT" data-name="Austria" d="M445,105 L470,105 L470,118 L445,118 Z" />
+  <path id="PT" data-name="Portugal" d="M330,120 L355,120 L355,150 L330,150 Z" />
+  <path id="GR" data-name="Greece" d="M470,130 L495,130 L495,150 L470,150 Z" />
+  <path id="UA" data-name="Ukraine" d="M470,80 L520,80 L520,110 L470,110 Z" />
+
+  <!-- Additional countries for better coverage -->
+  <path id="DK" data-name="Denmark" d="M425,55 L445,55 L445,70 L425,70 Z" />
+  <path id="FI" data-name="Finland" d="M465,15 L495,15 L495,60 L465,60 Z" />
+  <path id="IE" data-name="Ireland" d="M355,65 L375,65 L375,90 L355,90 Z" />
+  <path id="IS" data-name="Iceland" d="M320,20 L345,20 L345,40 L320,40 Z" />
+  <path id="SG" data-name="Singapore" d="M668,254 L672,254 L672,258 L668,258 Z" />
+</svg>
